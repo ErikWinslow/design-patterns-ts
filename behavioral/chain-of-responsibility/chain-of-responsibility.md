@@ -1,6 +1,6 @@
 # Chain of Responsibility
 
-**Web[2.5]՝** Behavioral (վարքային pattern)
+**Կատեգորիա՝** Behavioral (վարքային pattern)
 
 ## Ի՞նչ է սա
 
