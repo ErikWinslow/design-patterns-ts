@@ -1,7 +1,7 @@
 class PieceType {
-    color:string
-    name:string
-    symbol:string
+    color:string ;
+    name:string ;
+    symbol:string ;
     constructor (color:string , name:string , symbol:string) {
       this.color = color
       this.name = name ;
@@ -39,4 +39,24 @@ class PieceFactory {
         this.types.push(newType) ;
         return newType
     }
+    count (): number {
+      return this.types.length ;
+    }
 }
+
+const factory = new PieceFactory() ;
+const pieces: Piece[] = [] ;
+
+for (const col of ["a" , "b" , "c" , "d"]) {
+   pieces.push(new Piece(`${col}2`, factory.getType("white", "pawn", "♙")))
+}
+
+pieces.push(new Piece("b1" , factory.getType("white" , "knight", "♘"))) ;
+pieces.push(new Piece("g1" , factory.getType("white" , "knight", "♘"))) ;
+pieces.push(new Piece("e8" , factory.getType("black" , "king", "♚"))) ;
+
+for (const p of pieces) {
+    p.draw()
+}
+
+console.log(`Pieces: ${pieces.length}, piece type: ${factory.count()}`) ;
