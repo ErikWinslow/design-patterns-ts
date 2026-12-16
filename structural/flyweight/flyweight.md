@@ -96,7 +96,7 @@ for (const p of pieces) {
     p.draw();
 }
 
-console.log(`Pieces: ${pieces.length}, piece types: ${factory.count()}`);
+console.log(`Pieces: ${pieces.length}, piece type: ${factory.count()}`);
 ```
 
 ```
@@ -110,7 +110,7 @@ white pawn ♙ at d2
 white knight ♘ at b1
 white knight ♘ at g1
 black king ♚ at e8
-Pieces: 7, piece types: 3
+Pieces: 7, piece type: 3
 ```
 
 `Creating...`-ը տպվեց **ընդամենը 3 անգամ**, չնայած խաղաքարերը 7-ն են․ 4 զինվորները օգտագործում են **նույն** «white pawn» object-ը, 2 ձիերը՝ նույն «white knight»-ը։
